@@ -4,7 +4,7 @@ A real-time analog clock built with HTML, CSS and JavaScript. It shows the curre
 
 ## Live Demo
 
-https://zahoorahmad75.github.io/analog-clock/
+https://zahoorahmad75.github.io/Analog-Clock/
 
 ## Features
 
